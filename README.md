@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-504-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-506-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,8 +16,8 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 353 | 70.0% |
-| 🟨 JavaScript | 175 | 34.7% |
+| ⚙️ C++ | 355 | 70.2% |
+| 🟨 JavaScript | 175 | 34.6% |
 | 🗄️ SQL | 43 | 8.5% |
 | 🐍 Python | 5 | 1.0% |
 | 🔷 TypeScript | 1 | 0.2% |
@@ -232,6 +232,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 1282 | Group The People Given The Group Size They Belong To | 🟨 JavaScript |
 | 1287 | Element Appearing More Than25% In Sorted Array | ⚙️ C++ |
 | 1290 | Convert Binary Number In A Linked List To Integer | ⚙️ C++ |
+| 1299 | Replace Elements With Greatest Element On Right Side | ⚙️ C++ |
 | 1313 | Decompress Run- Length Encoded List | ⚙️ C++ |
 | 1323 | Maximum69 Number | ⚙️ C++ |
 | 1327 | List The Products Ordered In A Period | 🗄️ SQL |
@@ -399,6 +400,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 2652 | Sum Multiples | ⚙️ C++, 🟨 JavaScript |
 | 2657 | Find The Prefix Common Array Of Two Arrays | ⚙️ C++ |
 | 2667 | Create Hello World Function | 🟨 JavaScript, 🔷 TypeScript |
+| 2678 | Number Of Senior Citizens | ⚙️ C++ |
 | 2703 | Return Length Of Arguments Passed | 🟨 JavaScript |
 | 2704 | To Be Or Not To Be | 🟨 JavaScript |
 | 2716 | Minimize String Length | ⚙️ C++ |
