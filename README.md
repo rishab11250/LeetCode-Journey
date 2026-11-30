@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-501-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-504-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,9 +16,9 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 350 | 69.9% |
-| 🟨 JavaScript | 175 | 34.9% |
-| 🗄️ SQL | 43 | 8.6% |
+| ⚙️ C++ | 353 | 70.0% |
+| 🟨 JavaScript | 175 | 34.7% |
+| 🗄️ SQL | 43 | 8.5% |
 | 🐍 Python | 5 | 1.0% |
 | 🔷 TypeScript | 1 | 0.2% |
 
@@ -202,6 +202,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 917 | Reverse Only Letters | ⚙️ C++ |
 | 942 | D I String Match | ⚙️ C++ |
 | 945 | Minimum Increment To Make Array Unique | ⚙️ C++ |
+| 946 | Validate Stack Sequences | ⚙️ C++ |
 | 977 | Squares Of A Sorted Array | 🟨 JavaScript |
 | 985 | Sum Of Even Numbers After Queries | ⚙️ C++ |
 | 1002 | Find Common Characters | ⚙️ C++ |
@@ -240,6 +241,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 1344 | Angle Between Hands Of A Clock | ⚙️ C++ |
 | 1346 | Check If N And Its Double Exist | ⚙️ C++, 🟨 JavaScript |
 | 1351 | Count Negative Numbers In A Sorted Matrix | 🟨 JavaScript |
+| 1357 | Apply Discount Every N Orders | ⚙️ C++ |
 | 1358 | Number Of Substrings Containing All Three Characters | ⚙️ C++ |
 | 1365 | How Many Numbers Are Smaller Than The Current Number | ⚙️ C++, 🟨 JavaScript |
 | 1378 | Replace Employee I D With The Unique Identifier | 🗄️ SQL |
@@ -356,6 +358,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 2363 | Merge Similar Items | ⚙️ C++ |
 | 2367 | Number Of Arithmetic Triplets | ⚙️ C++ |
 | 2379 | Minimum Recolors To Get K Consecutive Black Blocks | ⚙️ C++ |
+| 2390 | Removing Stars From A String | ⚙️ C++ |
 | 2396 | Strictly Palindromic Number | 🟨 JavaScript |
 | 2404 | Most Frequent Even Element | ⚙️ C++ |
 | 2409 | Count Days Spent Together | ⚙️ C++ |
