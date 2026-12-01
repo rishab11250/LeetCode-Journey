@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-506-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-509-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,9 +16,9 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 355 | 70.2% |
-| 🟨 JavaScript | 175 | 34.6% |
-| 🗄️ SQL | 43 | 8.5% |
+| ⚙️ C++ | 358 | 70.3% |
+| 🟨 JavaScript | 175 | 34.4% |
+| 🗄️ SQL | 43 | 8.4% |
 | 🐍 Python | 5 | 1.0% |
 | 🔷 TypeScript | 1 | 0.2% |
 
@@ -94,6 +94,8 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 136 | Single Number | ⚙️ C++, 🟨 JavaScript |
 | 141 | Linked List Cycle | ⚙️ C++ |
 | 142 | Linked List Cycle I I | ⚙️ C++ |
+| 144 | Binary Tree Preorder Traversal | ⚙️ C++ |
+| 145 | Binary Tree Postorder Traversal | ⚙️ C++ |
 | 150 | Evaluate Reverse Polish Notation | ⚙️ C++ |
 | 151 | Reverse Words In A String | ⚙️ C++, 🟨 JavaScript |
 | 153 | Find Minimum In Rotated Sorted Array | ⚙️ C++, 🟨 JavaScript |
@@ -186,6 +188,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 707 | Design Linked List | ⚙️ C++ |
 | 709 | To Lower Case | ⚙️ C++, 🟨 JavaScript |
 | 728 | Self Dividing Numbers | ⚙️ C++ |
+| 735 | Asteroid Collision | ⚙️ C++ |
 | 739 | Daily Temperatures | ⚙️ C++ |
 | 744 | Find Smallest Letter Greater Than Target | 🟨 JavaScript |
 | 747 | Largest Number At Least Twice Of Others | 🟨 JavaScript |
