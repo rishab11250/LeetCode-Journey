@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-509-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-513-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,8 +16,8 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 358 | 70.3% |
-| 🟨 JavaScript | 175 | 34.4% |
+| ⚙️ C++ | 362 | 70.6% |
+| 🟨 JavaScript | 175 | 34.1% |
 | 🗄️ SQL | 43 | 8.4% |
 | 🐍 Python | 5 | 1.0% |
 | 🔷 TypeScript | 1 | 0.2% |
@@ -94,6 +94,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 136 | Single Number | ⚙️ C++, 🟨 JavaScript |
 | 141 | Linked List Cycle | ⚙️ C++ |
 | 142 | Linked List Cycle I I | ⚙️ C++ |
+| 143 | Reorder List | ⚙️ C++ |
 | 144 | Binary Tree Preorder Traversal | ⚙️ C++ |
 | 145 | Binary Tree Postorder Traversal | ⚙️ C++ |
 | 150 | Evaluate Reverse Polish Notation | ⚙️ C++ |
@@ -148,6 +149,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 342 | Power Of Four | ⚙️ C++, 🟨 JavaScript |
 | 344 | Reverse String | ⚙️ C++ |
 | 345 | Reverse Vowels Of A String | ⚙️ C++, 🟨 JavaScript |
+| 367 | Valid Perfect Square | ⚙️ C++ |
 | 387 | First Unique Character In A String | ⚙️ C++, 🟨 JavaScript |
 | 394 | Decode String | ⚙️ C++ |
 | 412 | Fizz Buzz | ⚙️ C++ |
@@ -155,6 +157,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 430 | Flatten A Multilevel Doubly Linked List | ⚙️ C++ |
 | 434 | Numberof Segmentsina String | ⚙️ C++ |
 | 438 | Find All Anagrams In A String | ⚙️ C++ |
+| 441 | Arranging Coins | ⚙️ C++ |
 | 442 | Find All Duplicates In An Array | ⚙️ C++ |
 | 443 | String Compression | ⚙️ C++ |
 | 448 | Find All Numbers Disappearedinan Array | ⚙️ C++ |
@@ -203,6 +206,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 896 | Monotonic Array | ⚙️ C++ |
 | 905 | Sort Array By Parity | ⚙️ C++ |
 | 917 | Reverse Only Letters | ⚙️ C++ |
+| 938 | Range Sum Of B S T | ⚙️ C++ |
 | 942 | D I String Match | ⚙️ C++ |
 | 945 | Minimum Increment To Make Array Unique | ⚙️ C++ |
 | 946 | Validate Stack Sequences | ⚙️ C++ |
