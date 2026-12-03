@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-513-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-516-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,9 +16,9 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 362 | 70.6% |
-| 🟨 JavaScript | 175 | 34.1% |
-| 🗄️ SQL | 43 | 8.4% |
+| ⚙️ C++ | 365 | 70.7% |
+| 🟨 JavaScript | 175 | 33.9% |
+| 🗄️ SQL | 43 | 8.3% |
 | 🐍 Python | 5 | 1.0% |
 | 🔷 TypeScript | 1 | 0.2% |
 
@@ -48,6 +48,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 2 | Add Two Numbers | ⚙️ C++ |
 | 3 | Longest Substring Without Repeating Characters | ⚙️ C++ |
 | 4 | Median Of Two Sorted Arrays | ⚙️ C++, 🟨 JavaScript |
+| 5 | Longest Palindromic Substring | ⚙️ C++ |
 | 7 | Reverse Integer | 🟨 JavaScript |
 | 8 | String To Integer(atoi) | ⚙️ C++ |
 | 9 | Palindrome Number | ⚙️ C++, 🟨 JavaScript |
@@ -150,6 +151,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 344 | Reverse String | ⚙️ C++ |
 | 345 | Reverse Vowels Of A String | ⚙️ C++, 🟨 JavaScript |
 | 367 | Valid Perfect Square | ⚙️ C++ |
+| 374 | Guess Number Higher Or Lower | ⚙️ C++ |
 | 387 | First Unique Character In A String | ⚙️ C++, 🟨 JavaScript |
 | 394 | Decode String | ⚙️ C++ |
 | 412 | Fizz Buzz | ⚙️ C++ |
@@ -277,6 +279,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 1528 | Shuffle String | 🟨 JavaScript |
 | 1534 | Count Good Triplets | 🟨 JavaScript |
 | 1539 | Kth Missing Positive Number | 🟨 JavaScript |
+| 1544 | Make The String Great | ⚙️ C++ |
 | 1545 | Find Kth Bit In Nth Binary String | 🟨 JavaScript |
 | 1550 | Three Consecutive Odds | 🟨 JavaScript |
 | 1551 | Minimum Operations To Make Array Equal | ⚙️ C++ |
