@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-516-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-523-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,9 +16,9 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 365 | 70.7% |
-| 🟨 JavaScript | 175 | 33.9% |
-| 🗄️ SQL | 43 | 8.3% |
+| ⚙️ C++ | 372 | 71.1% |
+| 🟨 JavaScript | 175 | 33.5% |
+| 🗄️ SQL | 43 | 8.2% |
 | 🐍 Python | 5 | 1.0% |
 | 🔷 TypeScript | 1 | 0.2% |
 
@@ -89,6 +89,10 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 88 | Merge Sorted Array | ⚙️ C++, 🟨 JavaScript |
 | 92 | Reverse Linked List I I | ⚙️ C++ |
 | 94 | Binary Tree Inorder Traversal | ⚙️ C++ |
+| 100 | Same Tree | ⚙️ C++ |
+| 101 | Symmetric Tree | ⚙️ C++ |
+| 102 | Binary Tree Level Order Traversal | ⚙️ C++ |
+| 104 | Maximum Depth Of Binary Tree | ⚙️ C++ |
 | 118 | Pascals Triangle | ⚙️ C++ |
 | 121 | Best Time To Buy And Sell Stock | ⚙️ C++ |
 | 125 | Valid Palindrome | ⚙️ C++, 🟨 JavaScript |
@@ -237,6 +241,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 1221 | Split A String In Balanced Strings | ⚙️ C++ |
 | 1227 | Airplane Seat Assignment Probability | ⚙️ C++ |
 | 1248 | Count Number Of Nice Subarrays | ⚙️ C++ |
+| 1268 | Search Suggestions System | ⚙️ C++ |
 | 1281 | Subtract The Product And Sum Of Digits Of An Integer | ⚙️ C++, 🟨 JavaScript |
 | 1282 | Group The People Given The Group Size They Belong To | 🟨 JavaScript |
 | 1287 | Element Appearing More Than25% In Sorted Array | ⚙️ C++ |
@@ -263,6 +268,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 1409 | Queries On A Permutation With Key | 🟨 JavaScript |
 | 1423 | Maximum Points You Can Obtain From Cards | ⚙️ C++ |
 | 1431 | Kids With The Greatest Number Of Candies | ⚙️ C++, 🟨 JavaScript |
+| 1441 | Build An Array With Stack Operations | ⚙️ C++ |
 | 1446 | Consecutive Characters | ⚙️ C++ |
 | 1455 | Check If A Word Occurs As A Prefix Of Any Word In A Sentence | 🟨 JavaScript |
 | 1456 | Maximum Number Of Vowels In A Substring Of Given Length | ⚙️ C++ |
@@ -359,6 +365,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 2181 | Merge Nodes In Between Zeros | ⚙️ C++ |
 | 2220 | Minimum Bit Flips To Convert Number | 🟨 JavaScript |
 | 2221 | Find Triangular Sum Of An Array | 🟨 JavaScript |
+| 2226 | Maximum Candies Allocated To K Children | ⚙️ C++ |
 | 2235 | Add Two Integers | ⚙️ C++ |
 | 2278 | Percentage Of Letter In String | ⚙️ C++ |
 | 2293 | Min Max Game | ⚙️ C++ |
