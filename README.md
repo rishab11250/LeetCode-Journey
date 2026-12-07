@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-523-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-526-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,8 +16,8 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 372 | 71.1% |
-| 🟨 JavaScript | 175 | 33.5% |
+| ⚙️ C++ | 375 | 71.3% |
+| 🟨 JavaScript | 175 | 33.3% |
 | 🗄️ SQL | 43 | 8.2% |
 | 🐍 Python | 5 | 1.0% |
 | 🔷 TypeScript | 1 | 0.2% |
@@ -193,7 +193,10 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 657 | Robot Return To Origin | ⚙️ C++, 🟨 JavaScript |
 | 682 | Baseball Game | ⚙️ C++, 🟨 JavaScript |
 | 693 | Binary Number With Alternating Bits | 🟨 JavaScript |
+| 700 | Search In A Binary Search Tree | ⚙️ C++ |
+| 701 | Insert Into A Binary Search Tree | ⚙️ C++ |
 | 704 | Binary Search | ⚙️ C++, 🟨 JavaScript |
+| 705 | Design Hash Set | ⚙️ C++ |
 | 707 | Design Linked List | ⚙️ C++ |
 | 709 | To Lower Case | ⚙️ C++, 🟨 JavaScript |
 | 728 | Self Dividing Numbers | ⚙️ C++ |
