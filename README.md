@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-528-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-530-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,8 +16,8 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 377 | 71.4% |
-| 🟨 JavaScript | 175 | 33.1% |
+| ⚙️ C++ | 379 | 71.5% |
+| 🟨 JavaScript | 175 | 33.0% |
 | 🗄️ SQL | 43 | 8.1% |
 | 🐍 Python | 5 | 0.9% |
 | 🔷 TypeScript | 1 | 0.2% |
@@ -97,6 +97,8 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 118 | Pascals Triangle | ⚙️ C++ |
 | 121 | Best Time To Buy And Sell Stock | ⚙️ C++ |
 | 125 | Valid Palindrome | ⚙️ C++, 🟨 JavaScript |
+| 134 | Gas Station | ⚙️ C++ |
+| 135 | Candy | ⚙️ C++ |
 | 136 | Single Number | ⚙️ C++, 🟨 JavaScript |
 | 141 | Linked List Cycle | ⚙️ C++ |
 | 142 | Linked List Cycle I I | ⚙️ C++ |
