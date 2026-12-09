@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-526-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-528-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,10 +16,10 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 375 | 71.3% |
-| 🟨 JavaScript | 175 | 33.3% |
-| 🗄️ SQL | 43 | 8.2% |
-| 🐍 Python | 5 | 1.0% |
+| ⚙️ C++ | 377 | 71.4% |
+| 🟨 JavaScript | 175 | 33.1% |
+| 🗄️ SQL | 43 | 8.1% |
+| 🐍 Python | 5 | 0.9% |
 | 🔷 TypeScript | 1 | 0.2% |
 
 ---
@@ -89,6 +89,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 88 | Merge Sorted Array | ⚙️ C++, 🟨 JavaScript |
 | 92 | Reverse Linked List I I | ⚙️ C++ |
 | 94 | Binary Tree Inorder Traversal | ⚙️ C++ |
+| 98 | Validate Binary Search Tree | ⚙️ C++ |
 | 100 | Same Tree | ⚙️ C++ |
 | 101 | Symmetric Tree | ⚙️ C++ |
 | 102 | Binary Tree Level Order Traversal | ⚙️ C++ |
@@ -230,6 +231,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 1047 | Remove All Adjacent Duplicates In String | ⚙️ C++ |
 | 1050 | Actors And Directors Who Cooperated At Least Three Times | 🗄️ SQL |
 | 1051 | Height Checker | ⚙️ C++ |
+| 1052 | Grumpy Bookstore Owner | ⚙️ C++ |
 | 1068 | Product Sales Analysis I | 🗄️ SQL |
 | 1071 | Greatest Common Divisor Of Strings | ⚙️ C++ |
 | 1078 | Occurrences After Bigram | ⚙️ C++ |
