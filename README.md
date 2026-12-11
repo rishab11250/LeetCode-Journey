@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-530-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-532-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,8 +16,8 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 379 | 71.5% |
-| 🟨 JavaScript | 175 | 33.0% |
+| ⚙️ C++ | 381 | 71.6% |
+| 🟨 JavaScript | 175 | 32.9% |
 | 🗄️ SQL | 43 | 8.1% |
 | 🐍 Python | 5 | 0.9% |
 | 🔷 TypeScript | 1 | 0.2% |
@@ -159,6 +159,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 345 | Reverse Vowels Of A String | ⚙️ C++, 🟨 JavaScript |
 | 367 | Valid Perfect Square | ⚙️ C++ |
 | 374 | Guess Number Higher Or Lower | ⚙️ C++ |
+| 380 | Insert Delete Get Random O-1 | ⚙️ C++ |
 | 387 | First Unique Character In A String | ⚙️ C++, 🟨 JavaScript |
 | 394 | Decode String | ⚙️ C++ |
 | 412 | Fizz Buzz | ⚙️ C++ |
@@ -376,6 +377,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 2235 | Add Two Integers | ⚙️ C++ |
 | 2278 | Percentage Of Letter In String | ⚙️ C++ |
 | 2293 | Min Max Game | ⚙️ C++ |
+| 2295 | Replace Elements In An Array | ⚙️ C++ |
 | 2315 | Count Asterisks | ⚙️ C++ |
 | 2351 | First Letter To Appear Twice | 🟨 JavaScript |
 | 2356 | Number Of Unique Subjects Taught By Each Teacher | 🗄️ SQL |
