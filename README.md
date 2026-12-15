@@ -5,7 +5,7 @@
 **A curated collection of my LeetCode solutions — building consistency, one problem at a time.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishab11250/)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-532-brightgreen?style=for-the-badge)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-538-brightgreen?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-5-blue?style=for-the-badge)
 
 </div>
@@ -16,9 +16,9 @@
 
 | Language | Problems | Percentage |
 |:---------|:--------:|:----------:|
-| ⚙️ C++ | 381 | 71.6% |
-| 🟨 JavaScript | 175 | 32.9% |
-| 🗄️ SQL | 43 | 8.1% |
+| ⚙️ C++ | 387 | 71.9% |
+| 🟨 JavaScript | 175 | 32.5% |
+| 🗄️ SQL | 43 | 8.0% |
 | 🐍 Python | 5 | 0.9% |
 | 🔷 TypeScript | 1 | 0.2% |
 
@@ -72,6 +72,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 49 | Group Anagrams | ⚙️ C++ |
 | 50 | Powx N | ⚙️ C++, 🟨 JavaScript |
 | 53 | Maximum Subarray | ⚙️ C++ |
+| 55 | Jump Game | ⚙️ C++ |
 | 56 | Merge Intervals | ⚙️ C++ |
 | 58 | Length Of Last Word | ⚙️ C++, 🟨 JavaScript |
 | 61 | Rotate List | ⚙️ C++ |
@@ -96,6 +97,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 104 | Maximum Depth Of Binary Tree | ⚙️ C++ |
 | 118 | Pascals Triangle | ⚙️ C++ |
 | 121 | Best Time To Buy And Sell Stock | ⚙️ C++ |
+| 122 | Best Time To Buy And Sell Stock I I | ⚙️ C++ |
 | 125 | Valid Palindrome | ⚙️ C++, 🟨 JavaScript |
 | 134 | Gas Station | ⚙️ C++ |
 | 135 | Candy | ⚙️ C++ |
@@ -116,6 +118,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 167 | Two Sum I I- Input Array Is Sorted | ⚙️ C++ |
 | 169 | Majority Element | ⚙️ C++, 🟨 JavaScript |
 | 171 | Excel Sheet Column Number | ⚙️ C++ |
+| 172 | Factorial Trailing Zeroes | ⚙️ C++ |
 | 175 | Combine Two Tables | 🗄️ SQL |
 | 176 | Second Highest Salary | 🗄️ SQL |
 | 177 | Nth Highest Salary | 🗄️ SQL |
@@ -145,6 +148,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 258 | Add Digits | ⚙️ C++, 🟨 JavaScript |
 | 263 | Ugly Number | ⚙️ C++ |
 | 268 | Missing Number | ⚙️ C++ |
+| 274 | H Index | ⚙️ C++ |
 | 278 | First Bad Version | ⚙️ C++ |
 | 283 | Move Zeroes | ⚙️ C++, 🟨 JavaScript |
 | 287 | Find The Duplicate Number | ⚙️ C++ |
@@ -160,6 +164,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 367 | Valid Perfect Square | ⚙️ C++ |
 | 374 | Guess Number Higher Or Lower | ⚙️ C++ |
 | 380 | Insert Delete Get Random O-1 | ⚙️ C++ |
+| 383 | Ransom Note | ⚙️ C++ |
 | 387 | First Unique Character In A String | ⚙️ C++, 🟨 JavaScript |
 | 394 | Decode String | ⚙️ C++ |
 | 412 | Fizz Buzz | ⚙️ C++ |
@@ -576,6 +581,7 @@ Each problem can have multiple language solutions organized in subdirectories:
 | 4116 | Assign Umbrella On Rainy Days | ⚙️ C++ |
 | 4117 | Minimum Range After Sum Operations | ⚙️ C++ |
 | 4120 | Count Dominant Elements | ⚙️ C++ |
+| 4139 | Longest Subsequence With Prime Differences I | ⚙️ C++ |
 
 ---
 
